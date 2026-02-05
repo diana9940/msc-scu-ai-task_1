@@ -1,0 +1,4 @@
+hello : Hi! How can I help you?
+what is ai: AI is the simulation of human intelligence.
+who are you: Sorry, I don't understand that yet.
+
